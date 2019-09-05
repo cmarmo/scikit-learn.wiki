@@ -3,9 +3,9 @@
 ### The website scheme
 *As of today September 5th 2019*
 
-<iframe src="./images/sklwebsite.svg"></iframe>
+![](./images/sklwebsite.svg)
 
 
 *Proposed evolution*
 
-<iframe src="./images/sklwebsiteproposed.svg"></iframe>
+![](./images/sklwebsiteproposed.svg)
